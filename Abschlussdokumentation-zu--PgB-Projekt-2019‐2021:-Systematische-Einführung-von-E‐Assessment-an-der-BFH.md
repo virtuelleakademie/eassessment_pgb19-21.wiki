@@ -1,6 +1,6 @@
-# ### Abschlussdokumentation zu 
-## PgB Projekt 2019-2021: Systematische Einführung von E-Assessment an der BFH
-### im Rahmen der Swissuniversities-Initiative: Stärkung der digitalen Kompetenzen im Bildungsbereich
+Abschlussdokumentation zu 
+PgB Projekt 2019-2021: Systematische Einführung von E-Assessment an der BFH
+im Rahmen der Swissuniversities-Initiative: Stärkung der digitalen Kompetenzen im Bildungsbereich
 
 1.	Ausgangslage
 [Factsheet zum Projekt](https://github.com/virtuelleakademie/eassessment_pgb19-21/wiki/Ausgangslage/Factsheet-PgB-EA.pdf)
